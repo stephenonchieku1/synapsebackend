@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai
+sqlalchemy
+pydantic
+python-dotenv
+aiofiles
+edge-tts
+python-multipart
